@@ -1,0 +1,6 @@
+.env
+.env.*
+!.env.example
+aus-notebooks-source.zip
+node_modules/
+.vercel/
